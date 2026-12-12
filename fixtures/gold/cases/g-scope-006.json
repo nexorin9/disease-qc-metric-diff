@@ -1,0 +1,44 @@
+{
+  "case_id": "g-scope-006",
+  "family": "caliber_scope_violation",
+  "label": "negative",
+  "intent": "MER-ME-02 填报侧声明的分母口径「同期住院患者病历总数」是 MER-TL-01（入院记录24小时内完成率）的官方分母口径，与 MER-ME-02 的官方口径不一致，拒不出差值",
+  "key": {
+    "dept_code": "0301",
+    "indicator_code": "MER-ME-02",
+    "period": "2026-10"
+  },
+  "expect": {
+    "cell_verdict": "caliber_scope_violation",
+    "cite_indicator": "MER-ME-02"
+  },
+  "filing_rows": [
+    {
+      "indicator_code": "MER-ME-02",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "399",
+      "denominator": "400",
+      "caliber_note": "同期住院患者病历总数"
+    }
+  ],
+  "system_rows": [
+    {
+      "indicator_code": "MER-ME-02",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "400",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期开展病理检查的住院患者病历总数"
+    }
+  ],
+  "source": {
+    "file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+    "doc_no": "国卫办医函〔2021〕28号附件",
+    "locator": "第 3 页 指标九 · 被替换进来的口径出自 指标四 MER-TL-01",
+    "excerpt": "指标九、病理检查记录符合率（MER-ME-02）",
+    "note": "判定依据为官方原文；探针载荷（数值 / 填报侧口径声明 / 版本号）为构造值"
+  }
+}

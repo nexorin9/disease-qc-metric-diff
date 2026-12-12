@@ -1,0 +1,33 @@
+{
+  "case_id": "g-req-004",
+  "family": "required_field_missing",
+  "label": "negative",
+  "intent": "报送行缺必填列 caliber_version（口径版本），该行报错并进错误报告，不进解析结果",
+  "key": {
+    "dept_code": "0301",
+    "indicator_code": "MER-TQ-01",
+    "period": "2026-10"
+  },
+  "expect": {
+    "row_error_code": "required_field_missing"
+  },
+  "filing_rows": [
+    {
+      "indicator_code": "MER-TQ-01",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "",
+      "numerator": "399",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期出院患者病历总数"
+    }
+  ],
+  "system_rows": [],
+  "source": {
+    "file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+    "doc_no": "国卫办医函〔2021〕28号附件",
+    "locator": "第 8 页 指标十九 · 必填列约定见 README「最小数据契约」",
+    "excerpt": "指标十九、出院患者病历2 日归档率（MER-TQ-01）",
+    "note": "判定依据为官方原文；探针载荷（数值 / 填报侧口径声明 / 版本号）为构造值"
+  }
+}

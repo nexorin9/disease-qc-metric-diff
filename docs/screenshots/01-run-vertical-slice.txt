@@ -1,0 +1,18 @@
+$ ./qcdiff run --inbox fixtures/inbox --system fixtures/system/system_counts.json --out out/discrepancies.json
+qcdiff run · 单病种 / 病案质控指标差异分析
+  口径字典    data/caliber_dictionary.yaml（27 项指标，口径版本 2021.1）
+  阈值表      data/rule_table.yaml（绝对差 ≥ 1 个百分点 或 相对差 ≥ 2，连续 3 期算持续偏离）
+  来源        [filing/xlsx] fixtures/inbox/0301/2026-08/indicator.xlsx（24 行，行级错误 0）
+  来源        [filing/xlsx] fixtures/inbox/0301/2026-09/indicator.xlsx（24 行，行级错误 0）
+  来源        [filing/xlsx] fixtures/inbox/0301/2026-10/indicator.xlsx（24 行，行级错误 0）
+  来源        [filing/xlsx] fixtures/inbox/0302/2026-08/indicator.xlsx（24 行，行级错误 0）
+  来源        [filing/xlsx] fixtures/inbox/0302/2026-09/indicator.xlsx（24 行，行级错误 0）
+  来源        [filing/xlsx] fixtures/inbox/0302/2026-10/indicator.xlsx（24 行，行级错误 0）
+  来源        [filing/xlsx] fixtures/inbox/0303/2026-08/indicator.xlsx（23 行，行级错误 0）
+  来源        [filing/xlsx] fixtures/inbox/0303/2026-09/indicator.xlsx（23 行，行级错误 0）
+  来源        [filing/xlsx] fixtures/inbox/0303/2026-10/indicator.xlsx（23 行，行级错误 0）
+  来源        [system/system_file] fixtures/system/system_counts.json（216 行，行级错误 0）
+  配对格子    216（口径一致可求差 207 · 口径被拒 9）
+  差异条目    13（持续偏离 1 · 单期偏离 3 · 缺报 3 · 未取到 0）
+  行级错误    0
+  产物        out/discrepancies.json

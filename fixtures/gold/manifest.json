@@ -1,0 +1,847 @@
+{
+  "meta": {
+    "note": "金标准夹具：标签来自官方原文，探针载荷是构造值；不得用被测代码生成期望值",
+    "corpus_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+    "corpus_doc_no": "国卫办医函〔2021〕28号附件",
+    "notice_file": "domain/corpus/records/mrq_control_notice_印发病案管理质量控制指标2021年版通知.txt",
+    "notice_doc_no": "国卫办医函〔2021〕28号",
+    "excerpt_file": "data/source/mrq_control_2021_extract.txt",
+    "label_source": "官方原文：各指标的定义与分母口径逐条对应到domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf（国卫办医函〔2021〕28号附件）；版本登记依据：国卫办医函〔2021〕28号附件对病案首页四项指标「说明」中引述的卫医政发〔2011〕84号 / 国卫办医发〔2016〕24号",
+    "probe_source": "探针载荷（分子分母数值、填报侧口径声明、版本号字符串）为构造值，只用于触发判定分支",
+    "generator": "scripts/build_gold_fixtures.py"
+  },
+  "counts": {
+    "cases": 101,
+    "positive": 30,
+    "negative": 71,
+    "families": {
+      "caliber_match_delta": 24,
+      "caliber_scope_undeclared": 3,
+      "caliber_scope_violation": 24,
+      "caliber_version_malformed": 3,
+      "caliber_version_mismatch": 4,
+      "caliber_version_unregistered": 6,
+      "cardinality_conflict": 3,
+      "continuous_deviation": 3,
+      "denominator_zero": 3,
+      "dirty_row_reported": 3,
+      "formula_input_incomplete": 3,
+      "indicator_unknown": 6,
+      "missing_report": 3,
+      "numerator_exceeds_denominator": 3,
+      "required_field_missing": 5,
+      "single_deviation": 3,
+      "source_missing": 2
+    }
+  },
+  "cases": [
+    {
+      "case_id": "g-match-001",
+      "file": "cases/g-match-001.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-002",
+      "file": "cases/g-match-002.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-003",
+      "file": "cases/g-match-003.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-004",
+      "file": "cases/g-match-004.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-005",
+      "file": "cases/g-match-005.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-006",
+      "file": "cases/g-match-006.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-007",
+      "file": "cases/g-match-007.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-008",
+      "file": "cases/g-match-008.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-009",
+      "file": "cases/g-match-009.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-010",
+      "file": "cases/g-match-010.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-011",
+      "file": "cases/g-match-011.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-012",
+      "file": "cases/g-match-012.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-013",
+      "file": "cases/g-match-013.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-014",
+      "file": "cases/g-match-014.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-015",
+      "file": "cases/g-match-015.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-016",
+      "file": "cases/g-match-016.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-017",
+      "file": "cases/g-match-017.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-018",
+      "file": "cases/g-match-018.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-019",
+      "file": "cases/g-match-019.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-020",
+      "file": "cases/g-match-020.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-021",
+      "file": "cases/g-match-021.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-022",
+      "file": "cases/g-match-022.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-023",
+      "file": "cases/g-match-023.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-match-024",
+      "file": "cases/g-match-024.json",
+      "family": "caliber_match_delta",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-001",
+      "file": "cases/g-scope-001.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-002",
+      "file": "cases/g-scope-002.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-003",
+      "file": "cases/g-scope-003.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-004",
+      "file": "cases/g-scope-004.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-005",
+      "file": "cases/g-scope-005.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-006",
+      "file": "cases/g-scope-006.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-007",
+      "file": "cases/g-scope-007.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-008",
+      "file": "cases/g-scope-008.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-009",
+      "file": "cases/g-scope-009.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-010",
+      "file": "cases/g-scope-010.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-011",
+      "file": "cases/g-scope-011.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-012",
+      "file": "cases/g-scope-012.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-013",
+      "file": "cases/g-scope-013.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-014",
+      "file": "cases/g-scope-014.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-015",
+      "file": "cases/g-scope-015.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-016",
+      "file": "cases/g-scope-016.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-017",
+      "file": "cases/g-scope-017.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-018",
+      "file": "cases/g-scope-018.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-019",
+      "file": "cases/g-scope-019.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-020",
+      "file": "cases/g-scope-020.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-021",
+      "file": "cases/g-scope-021.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-022",
+      "file": "cases/g-scope-022.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-023",
+      "file": "cases/g-scope-023.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-scope-024",
+      "file": "cases/g-scope-024.json",
+      "family": "caliber_scope_violation",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-ver-mismatch-001",
+      "file": "cases/g-ver-mismatch-001.json",
+      "family": "caliber_version_mismatch",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-ver-mismatch-002",
+      "file": "cases/g-ver-mismatch-002.json",
+      "family": "caliber_version_mismatch",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-ver-mismatch-003",
+      "file": "cases/g-ver-mismatch-003.json",
+      "family": "caliber_version_mismatch",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-ver-mismatch-004",
+      "file": "cases/g-ver-mismatch-004.json",
+      "family": "caliber_version_mismatch",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-ver-unreg-001",
+      "file": "cases/g-ver-unreg-001.json",
+      "family": "caliber_version_unregistered",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-ver-unreg-002",
+      "file": "cases/g-ver-unreg-002.json",
+      "family": "caliber_version_unregistered",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-ver-unreg-003",
+      "file": "cases/g-ver-unreg-003.json",
+      "family": "caliber_version_unregistered",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-ver-unreg-004",
+      "file": "cases/g-ver-unreg-004.json",
+      "family": "caliber_version_unregistered",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-ver-unreg-005",
+      "file": "cases/g-ver-unreg-005.json",
+      "family": "caliber_version_unregistered",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-ver-unreg-006",
+      "file": "cases/g-ver-unreg-006.json",
+      "family": "caliber_version_unregistered",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-ver-bad-001",
+      "file": "cases/g-ver-bad-001.json",
+      "family": "caliber_version_malformed",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-ver-bad-002",
+      "file": "cases/g-ver-bad-002.json",
+      "family": "caliber_version_malformed",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-ver-bad-003",
+      "file": "cases/g-ver-bad-003.json",
+      "family": "caliber_version_malformed",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-unk-001",
+      "file": "cases/g-unk-001.json",
+      "family": "indicator_unknown",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-unk-002",
+      "file": "cases/g-unk-002.json",
+      "family": "indicator_unknown",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-unk-003",
+      "file": "cases/g-unk-003.json",
+      "family": "indicator_unknown",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-unk-004",
+      "file": "cases/g-unk-004.json",
+      "family": "indicator_unknown",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-unk-005",
+      "file": "cases/g-unk-005.json",
+      "family": "indicator_unknown",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-unk-006",
+      "file": "cases/g-unk-006.json",
+      "family": "indicator_unknown",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-work-001",
+      "file": "cases/g-work-001.json",
+      "family": "formula_input_incomplete",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-work-002",
+      "file": "cases/g-work-002.json",
+      "family": "formula_input_incomplete",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-work-003",
+      "file": "cases/g-work-003.json",
+      "family": "formula_input_incomplete",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-den0-001",
+      "file": "cases/g-den0-001.json",
+      "family": "denominator_zero",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-den0-002",
+      "file": "cases/g-den0-002.json",
+      "family": "denominator_zero",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-den0-003",
+      "file": "cases/g-den0-003.json",
+      "family": "denominator_zero",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-numgt-001",
+      "file": "cases/g-numgt-001.json",
+      "family": "numerator_exceeds_denominator",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-numgt-002",
+      "file": "cases/g-numgt-002.json",
+      "family": "numerator_exceeds_denominator",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-numgt-003",
+      "file": "cases/g-numgt-003.json",
+      "family": "numerator_exceeds_denominator",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-req-001",
+      "file": "cases/g-req-001.json",
+      "family": "required_field_missing",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-req-002",
+      "file": "cases/g-req-002.json",
+      "family": "required_field_missing",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-req-003",
+      "file": "cases/g-req-003.json",
+      "family": "required_field_missing",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-req-004",
+      "file": "cases/g-req-004.json",
+      "family": "required_field_missing",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-req-005",
+      "file": "cases/g-req-005.json",
+      "family": "required_field_missing",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-card-001",
+      "file": "cases/g-card-001.json",
+      "family": "cardinality_conflict",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-card-002",
+      "file": "cases/g-card-002.json",
+      "family": "cardinality_conflict",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-card-003",
+      "file": "cases/g-card-003.json",
+      "family": "cardinality_conflict",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-miss-001",
+      "file": "cases/g-miss-001.json",
+      "family": "missing_report",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-miss-002",
+      "file": "cases/g-miss-002.json",
+      "family": "missing_report",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-miss-003",
+      "file": "cases/g-miss-003.json",
+      "family": "missing_report",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-srcmiss-001",
+      "file": "cases/g-srcmiss-001.json",
+      "family": "source_missing",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-srcmiss-002",
+      "file": "cases/g-srcmiss-002.json",
+      "family": "source_missing",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-noscope-001",
+      "file": "cases/g-noscope-001.json",
+      "family": "caliber_scope_undeclared",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-noscope-002",
+      "file": "cases/g-noscope-002.json",
+      "family": "caliber_scope_undeclared",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-noscope-003",
+      "file": "cases/g-noscope-003.json",
+      "family": "caliber_scope_undeclared",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-cont-001",
+      "file": "cases/g-cont-001.json",
+      "family": "continuous_deviation",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-cont-002",
+      "file": "cases/g-cont-002.json",
+      "family": "continuous_deviation",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-cont-003",
+      "file": "cases/g-cont-003.json",
+      "family": "continuous_deviation",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-single-001",
+      "file": "cases/g-single-001.json",
+      "family": "single_deviation",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-single-002",
+      "file": "cases/g-single-002.json",
+      "family": "single_deviation",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-single-003",
+      "file": "cases/g-single-003.json",
+      "family": "single_deviation",
+      "label": "positive",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-dirty-001",
+      "file": "cases/g-dirty-001.json",
+      "family": "dirty_row_reported",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-dirty-002",
+      "file": "cases/g-dirty-002.json",
+      "family": "dirty_row_reported",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    },
+    {
+      "case_id": "g-dirty-003",
+      "file": "cases/g-dirty-003.json",
+      "family": "dirty_row_reported",
+      "label": "negative",
+      "source_file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "doc_no": "国卫办医函〔2021〕28号附件"
+    }
+  ]
+}

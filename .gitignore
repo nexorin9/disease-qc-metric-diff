@@ -1,0 +1,46 @@
+# ---- 环境与凭据 ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- 运行时数据 ----
+data/generated/
+data/external/
+reports/
+out/
+logs/
+*.log
+*.tmp
+*.temp
+
+# ---- 构建产物 ----
+bin/
+dist/
+build/
+target/
+coverage/
+*.exe
+*.dylib
+*.so
+*.test
+qcdiff
+
+# ---- 缓存 ----
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.idea/
+.vscode/
+
+# ---- 平台 ----
+.DS_Store
+Thumbs.db
+
+# ---- round 元数据（不应进入项目仓库）----
+score.json
+progress.txt
+task.json

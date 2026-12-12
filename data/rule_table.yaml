@@ -1,0 +1,34 @@
+# 差异阈值表（院内口径，非官方规定）
+#
+# 口径（重要）：本表的数值**不是**国卫办医函〔2021〕28号附件规定的内容，
+# 官方文件只规定「算什么」（分子分母口径），不规定「差多少算异常」。
+# 阈值由质控办按院内管理要求设定，变更时改本文件并留痕，不改口径字典。
+#
+# abs_diff_pp    绝对差阈值，单位「百分点」（两侧率值之差）
+# rel_diff       相对差阈值（差值 ÷ 系统侧率值）
+# consecutive_periods  连续命中达到该期数才算持续偏离；只差一期的只做观察
+
+meta:
+  note: 阈值由质控办设定，口径由国卫办医函〔2021〕28号附件规定，两者分开维护
+  scope: 单病种与病案质控指标月度汇总
+  maintainer: 质控办
+
+defaults:
+  ratio:
+    abs_diff_pp: 1.0
+    rel_diff: 0.02
+    consecutive_periods: 3
+  workload:
+    abs_diff_pp: 2.0
+    rel_diff: 0.05
+    consecutive_periods: 3
+
+overrides:
+  MER-TQ-03:
+    abs_diff_pp: 0.5
+  MER-TQ-04:
+    abs_diff_pp: 0.5
+  MER-TQ-05:
+    abs_diff_pp: 0.5
+  MER-TQ-06:
+    abs_diff_pp: 0.5

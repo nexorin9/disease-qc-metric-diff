@@ -1,0 +1,43 @@
+{
+  "case_id": "g-ver-bad-003",
+  "family": "caliber_version_malformed",
+  "label": "negative",
+  "intent": "MER-TQ-06 系统侧口径版本号「二〇二一年」格式非法，拒绝出差值",
+  "key": {
+    "dept_code": "0301",
+    "indicator_code": "MER-TQ-06",
+    "period": "2026-10"
+  },
+  "expect": {
+    "cell_verdict": "caliber_version_malformed"
+  },
+  "filing_rows": [
+    {
+      "indicator_code": "MER-TQ-06",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "399",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期出院手术患者病历总数"
+    }
+  ],
+  "system_rows": [
+    {
+      "indicator_code": "MER-TQ-06",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "二〇二一年",
+      "numerator": "400",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期出院手术患者病历总数"
+    }
+  ],
+  "source": {
+    "file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+    "doc_no": "国卫办医函〔2021〕28号附件",
+    "locator": "第 9 页 指标二十四 · 版本号格式约定见口径字典与 README",
+    "excerpt": "指标二十四、主要手术编码正确率（MER-TQ-06）",
+    "note": "判定依据为官方原文；探针载荷（数值 / 填报侧口径声明 / 版本号）为构造值"
+  }
+}

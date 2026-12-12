@@ -1,0 +1,44 @@
+{
+  "case_id": "g-numgt-003",
+  "family": "numerator_exceeds_denominator",
+  "label": "negative",
+  "intent": "MER-TQ-08 报送侧分子大于分母，与官方公式（分子是分母的子集）矛盾，报错",
+  "key": {
+    "dept_code": "0301",
+    "indicator_code": "MER-TQ-08",
+    "period": "2026-10"
+  },
+  "expect": {
+    "cell_verdict": "numerator_exceeds_denominator",
+    "cite_indicator": "MER-TQ-08"
+  },
+  "filing_rows": [
+    {
+      "indicator_code": "MER-TQ-08",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "500",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期存在知情同意书签署的出院患者病历总数"
+    }
+  ],
+  "system_rows": [
+    {
+      "indicator_code": "MER-TQ-08",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "400",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期存在知情同意书签署的出院患者病历总数"
+    }
+  ],
+  "source": {
+    "file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+    "doc_no": "国卫办医函〔2021〕28号附件",
+    "locator": "第 10 页 指标二十六 · 官方定义：分子是同期病历总数的子集",
+    "excerpt": "指标二十六、知情同意书规范签署率（MER-TQ-08）",
+    "note": "判定依据为官方原文；探针载荷（数值 / 填报侧口径声明 / 版本号）为构造值"
+  }
+}

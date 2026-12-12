@@ -1,0 +1,54 @@
+{
+  "case_id": "g-dirty-002",
+  "family": "dirty_row_reported",
+  "label": "negative",
+  "intent": "报送表里 MER-ME-03 那行分子不是整数 → 该行进错误报告；MER-D&T-01 那行照常解析并完成配对",
+  "key": {
+    "dept_code": "0301",
+    "indicator_code": "MER-D&T-01",
+    "period": "2026-10"
+  },
+  "expect": {
+    "row_error_code": "not_a_number",
+    "cell_verdict": "ok",
+    "cite_indicator": "MER-D&T-01"
+  },
+  "filing_rows": [
+    {
+      "indicator_code": "MER-ME-03",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "九十九",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期开展细菌培养检查的住院患者病历总数"
+    },
+    {
+      "indicator_code": "MER-D&T-01",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "399",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期使用抗菌药物的住院患者病历总数"
+    }
+  ],
+  "system_rows": [
+    {
+      "indicator_code": "MER-D&T-01",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "400",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期使用抗菌药物的住院患者病历总数"
+    }
+  ],
+  "source": {
+    "file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+    "doc_no": "国卫办医函〔2021〕28号附件",
+    "locator": "第 4 页 指标十一 · 脏行处置约定见 README「错误与降级」",
+    "excerpt": "指标十一、抗菌药物使用记录符合率（MER-D&T-01）",
+    "note": "判定依据为官方原文；探针载荷（数值 / 填报侧口径声明 / 版本号）为构造值"
+  }
+}

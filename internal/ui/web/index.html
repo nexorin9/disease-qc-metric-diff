@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>质控差异核查工作台</title>
+  <link rel="stylesheet" href="/assets/tokens.css" />
+  <link rel="stylesheet" href="/assets/app.css" />
+</head>
+<body>
+  <div class="workbench">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h10"/></svg>
+        <span>质控核查</span>
+      </div>
+      <nav aria-label="主导航" id="nav">
+        <button type="button" class="nav-item is-active" data-view="待核对">待核对 <span class="badge" id="badge">0</span></button>
+        <button type="button" class="nav-item" data-view="持续偏离">持续偏离</button>
+        <button type="button" class="nav-item" data-view="口径变更">口径变更</button>
+        <button type="button" class="nav-item" data-view="通知状态">通知状态</button>
+      </nav>
+    </aside>
+    <main class="content">
+      <header class="page-header">
+        <h1>质控差异核查工作台</h1>
+        <p class="muted">月度上报前逐格对账，口径对不上的格子只出拒绝理由，不出差值。</p>
+        <div class="header-tools">
+          <label class="field"><span>本期</span><input id="period" type="text" placeholder="2026-10" /></label>
+          <label class="field"><span>科室</span><input id="dept" type="text" placeholder="0301" /></label>
+          <button type="button" class="btn btn-secondary" id="refresh">刷新</button>
+          <button type="button" class="btn btn-primary" id="run-now">立即跑一轮</button>
+        </div>
+      </header>
+      <section class="content-body">
+        <div class="toolbar" id="filters">
+          <label class="field"><span>指标</span><input id="filter-indicator" type="text" /></label>
+          <label class="field"><span>异常类型</span><input id="filter-anomaly" type="text" /></label>
+          <label class="field"><span>状态</span><input id="filter-status" type="text" /></label>
+          <button type="button" class="btn btn-secondary" id="apply-filter">筛选</button>
+          <button type="button" class="btn btn-secondary" id="export">导出台账</button>
+        </div>
+        <div id="view" aria-live="polite"></div>
+        <div id="detail-root"></div>
+      </section>
+    </main>
+  </div>
+  <dialog class="confirm-dialog" id="confirm-dialog">
+    <h2 id="confirm-title">确认操作</h2>
+    <p id="confirm-body">该操作会发起出站调用，请确认。</p>
+    <div class="dialog-actions">
+      <button type="button" class="btn btn-secondary" id="confirm-cancel">取消</button>
+      <button type="button" class="btn btn-danger" id="confirm-ok">确认</button>
+    </div>
+  </dialog>
+  <div id="toast-root"></div>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

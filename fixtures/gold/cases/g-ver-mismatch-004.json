@@ -1,0 +1,43 @@
+{
+  "case_id": "g-ver-mismatch-004",
+  "family": "caliber_version_mismatch",
+  "label": "negative",
+  "intent": "MER-TQ-06 系统侧仍按 2011.1（卫医政发〔2011〕84号 / 国卫办医发〔2016〕24号）报数，与填报侧 2021.1 口径版本不一致，拒不出差值",
+  "key": {
+    "dept_code": "0301",
+    "indicator_code": "MER-TQ-06",
+    "period": "2026-10"
+  },
+  "expect": {
+    "cell_verdict": "caliber_version_mismatch"
+  },
+  "filing_rows": [
+    {
+      "indicator_code": "MER-TQ-06",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "399",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期出院手术患者病历总数"
+    }
+  ],
+  "system_rows": [
+    {
+      "indicator_code": "MER-TQ-06",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2011.1",
+      "numerator": "400",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期出院手术患者病历总数"
+    }
+  ],
+  "source": {
+    "file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+    "doc_no": "国卫办医函〔2021〕28号附件",
+    "locator": "第 9 页 指标二十四 · 指标二十四 的「说明」引述 2011 版病案首页口径要求",
+    "excerpt": "指标二十四、主要手术编码正确率（MER-TQ-06）",
+    "note": "判定依据为官方原文；探针载荷（数值 / 填报侧口径声明 / 版本号）为构造值"
+  }
+}

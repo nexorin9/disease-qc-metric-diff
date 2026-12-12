@@ -1,0 +1,44 @@
+{
+  "case_id": "g-den0-003",
+  "family": "denominator_zero",
+  "label": "negative",
+  "intent": "MER-TQ-06 分母为 0，官方公式不可计算，报错不参与差值",
+  "key": {
+    "dept_code": "0301",
+    "indicator_code": "MER-TQ-06",
+    "period": "2026-10"
+  },
+  "expect": {
+    "cell_verdict": "denominator_zero",
+    "cite_indicator": "MER-TQ-06"
+  },
+  "filing_rows": [
+    {
+      "indicator_code": "MER-TQ-06",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "0",
+      "denominator": "0",
+      "caliber_note": "分母口径：同期出院手术患者病历总数"
+    }
+  ],
+  "system_rows": [
+    {
+      "indicator_code": "MER-TQ-06",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "400",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期出院手术患者病历总数"
+    }
+  ],
+  "source": {
+    "file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+    "doc_no": "国卫办医函〔2021〕28号附件",
+    "locator": "第 9 页 指标二十四 · 官方公式的分母是同期病历总数，为 0 时不可计算",
+    "excerpt": "指标二十四、主要手术编码正确率（MER-TQ-06）",
+    "note": "判定依据为官方原文；探针载荷（数值 / 填报侧口径声明 / 版本号）为构造值"
+  }
+}

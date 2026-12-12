@@ -1,0 +1,3460 @@
+{
+  "items": [
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-01",
+      "period": "2026-08",
+      "numerator": 296,
+      "denominator": 301,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用抗菌药物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-02",
+      "period": "2026-08",
+      "numerator": 295,
+      "denominator": 300,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤化学治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-03",
+      "period": "2026-08",
+      "numerator": 290,
+      "denominator": 295,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤放射治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-04",
+      "period": "2026-08",
+      "numerator": 332,
+      "denominator": 337,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-05",
+      "period": "2026-08",
+      "numerator": 234,
+      "denominator": 239,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用植入物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-06",
+      "period": "2026-08",
+      "numerator": 255,
+      "denominator": 259,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在临床用血的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-07",
+      "period": "2026-08",
+      "numerator": 253,
+      "denominator": 254,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-08",
+      "period": "2026-08",
+      "numerator": 375,
+      "denominator": 378,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受抢救的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-ME-01",
+      "period": "2026-08",
+      "numerator": 199,
+      "denominator": 201,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：接受CT/MRI检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-ME-02",
+      "period": "2026-08",
+      "numerator": 283,
+      "denominator": 283,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展病理检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-ME-03",
+      "period": "2026-08",
+      "numerator": 211,
+      "denominator": 215,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展细菌培养检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TL-01",
+      "period": "2026-08",
+      "numerator": 332,
+      "denominator": 335,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TL-02",
+      "period": "2026-08",
+      "numerator": 296,
+      "denominator": 297,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TL-03",
+      "period": "2026-08",
+      "numerator": 302,
+      "denominator": 302,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TL-04",
+      "period": "2026-08",
+      "numerator": 297,
+      "denominator": 299,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-01",
+      "period": "2026-08",
+      "numerator": 332,
+      "denominator": 334,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-02",
+      "period": "2026-08",
+      "numerator": 343,
+      "denominator": 344,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-03",
+      "period": "2026-08",
+      "numerator": 262,
+      "denominator": 262,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-04",
+      "period": "2026-08",
+      "numerator": 367,
+      "denominator": 370,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-05",
+      "period": "2026-08",
+      "numerator": 373,
+      "denominator": 375,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-06",
+      "period": "2026-08",
+      "numerator": 303,
+      "denominator": 303,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-07",
+      "period": "2026-08",
+      "numerator": 218,
+      "denominator": 221,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-08",
+      "period": "2026-08",
+      "numerator": 230,
+      "denominator": 231,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在知情同意书签署的出院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-09",
+      "period": "2026-08",
+      "numerator": 236,
+      "denominator": 236,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-01",
+      "period": "2026-09",
+      "numerator": 290,
+      "denominator": 290,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用抗菌药物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-02",
+      "period": "2026-09",
+      "numerator": 206,
+      "denominator": 208,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤化学治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-03",
+      "period": "2026-09",
+      "numerator": 301,
+      "denominator": 306,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤放射治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-04",
+      "period": "2026-09",
+      "numerator": 324,
+      "denominator": 326,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-05",
+      "period": "2026-09",
+      "numerator": 326,
+      "denominator": 331,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用植入物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-06",
+      "period": "2026-09",
+      "numerator": 266,
+      "denominator": 270,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在临床用血的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-07",
+      "period": "2026-09",
+      "numerator": 260,
+      "denominator": 265,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-08",
+      "period": "2026-09",
+      "numerator": 367,
+      "denominator": 367,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受抢救的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-ME-01",
+      "period": "2026-09",
+      "numerator": 369,
+      "denominator": 370,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：接受CT/MRI检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-ME-02",
+      "period": "2026-09",
+      "numerator": 373,
+      "denominator": 375,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展病理检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-ME-03",
+      "period": "2026-09",
+      "numerator": 224,
+      "denominator": 226,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展细菌培养检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TL-01",
+      "period": "2026-09",
+      "numerator": 243,
+      "denominator": 243,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TL-02",
+      "period": "2026-09",
+      "numerator": 206,
+      "denominator": 209,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TL-03",
+      "period": "2026-09",
+      "numerator": 288,
+      "denominator": 291,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TL-04",
+      "period": "2026-09",
+      "numerator": 207,
+      "denominator": 207,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-01",
+      "period": "2026-09",
+      "numerator": 318,
+      "denominator": 323,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-02",
+      "period": "2026-09",
+      "numerator": 350,
+      "denominator": 355,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-03",
+      "period": "2026-09",
+      "numerator": 350,
+      "denominator": 350,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-04",
+      "period": "2026-09",
+      "numerator": 277,
+      "denominator": 282,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-05",
+      "period": "2026-09",
+      "numerator": 361,
+      "denominator": 364,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-06",
+      "period": "2026-09",
+      "numerator": 313,
+      "denominator": 314,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-07",
+      "period": "2026-09",
+      "numerator": 309,
+      "denominator": 309,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-08",
+      "period": "2026-09",
+      "numerator": 320,
+      "denominator": 323,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在知情同意书签署的出院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-09",
+      "period": "2026-09",
+      "numerator": 224,
+      "denominator": 225,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-01",
+      "period": "2026-10",
+      "numerator": 313,
+      "denominator": 318,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用抗菌药物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-02",
+      "period": "2026-10",
+      "numerator": 280,
+      "denominator": 283,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤化学治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-03",
+      "period": "2026-10",
+      "numerator": 277,
+      "denominator": 278,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤放射治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-04",
+      "period": "2026-10",
+      "numerator": 350,
+      "denominator": 354,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-05",
+      "period": "2026-10",
+      "numerator": 355,
+      "denominator": 359,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用植入物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-06",
+      "period": "2026-10",
+      "numerator": 237,
+      "denominator": 242,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在临床用血的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-07",
+      "period": "2026-10",
+      "numerator": 237,
+      "denominator": 237,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-D\u0026T-08",
+      "period": "2026-10",
+      "numerator": 210,
+      "denominator": 215,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受抢救的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-ME-01",
+      "period": "2026-10",
+      "numerator": 218,
+      "denominator": 218,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：接受CT/MRI检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-ME-02",
+      "period": "2026-10",
+      "numerator": 294,
+      "denominator": 300,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展病理检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-ME-03",
+      "period": "2026-10",
+      "numerator": 375,
+      "denominator": 378,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展细菌培养检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TL-01",
+      "period": "2026-10",
+      "numerator": 316,
+      "denominator": 318,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TL-02",
+      "period": "2026-10",
+      "numerator": 235,
+      "denominator": 237,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TL-03",
+      "period": "2026-10",
+      "numerator": 319,
+      "denominator": 319,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TL-04",
+      "period": "2026-10",
+      "numerator": 355,
+      "denominator": 359,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-01",
+      "period": "2026-10",
+      "numerator": 348,
+      "denominator": 351,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-02",
+      "period": "2026-10",
+      "numerator": 327,
+      "denominator": 327,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-03",
+      "period": "2026-10",
+      "numerator": 322,
+      "denominator": 322,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-04",
+      "period": "2026-10",
+      "numerator": 309,
+      "denominator": 310,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-05",
+      "period": "2026-10",
+      "numerator": 210,
+      "denominator": 212,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-06",
+      "period": "2026-10",
+      "numerator": 284,
+      "denominator": 286,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-07",
+      "period": "2026-10",
+      "numerator": 277,
+      "denominator": 281,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-08",
+      "period": "2026-10",
+      "numerator": 349,
+      "denominator": 351,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在知情同意书签署的出院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0301",
+      "indicator_code": "MER-TQ-09",
+      "period": "2026-10",
+      "numerator": 253,
+      "denominator": 253,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-01",
+      "period": "2026-08",
+      "numerator": 226,
+      "denominator": 229,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用抗菌药物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-02",
+      "period": "2026-08",
+      "numerator": 326,
+      "denominator": 326,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤化学治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-03",
+      "period": "2026-08",
+      "numerator": 225,
+      "denominator": 228,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤放射治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-04",
+      "period": "2026-08",
+      "numerator": 230,
+      "denominator": 233,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-05",
+      "period": "2026-08",
+      "numerator": 363,
+      "denominator": 368,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用植入物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-06",
+      "period": "2026-08",
+      "numerator": 363,
+      "denominator": 363,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在临床用血的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-07",
+      "period": "2026-08",
+      "numerator": 265,
+      "denominator": 269,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-08",
+      "period": "2026-08",
+      "numerator": 273,
+      "denominator": 274,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受抢救的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-ME-01",
+      "period": "2026-08",
+      "numerator": 360,
+      "denominator": 362,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：接受CT/MRI检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-ME-02",
+      "period": "2026-08",
+      "numerator": 363,
+      "denominator": 367,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展病理检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-ME-03",
+      "period": "2026-08",
+      "numerator": 307,
+      "denominator": 311,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展细菌培养检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TL-01",
+      "period": "2026-08",
+      "numerator": 248,
+      "denominator": 251,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TL-02",
+      "period": "2026-08",
+      "numerator": 200,
+      "denominator": 201,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TL-03",
+      "period": "2026-08",
+      "numerator": 206,
+      "denominator": 206,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TL-04",
+      "period": "2026-08",
+      "numerator": 212,
+      "denominator": 215,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-01",
+      "period": "2026-08",
+      "numerator": 236,
+      "denominator": 238,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-02",
+      "period": "2026-08",
+      "numerator": 259,
+      "denominator": 260,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-03",
+      "period": "2026-08",
+      "numerator": 357,
+      "denominator": 358,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-04",
+      "period": "2026-08",
+      "numerator": 271,
+      "denominator": 274,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-05",
+      "period": "2026-08",
+      "numerator": 277,
+      "denominator": 279,
+      "caliber_version": "2011.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-06",
+      "period": "2026-08",
+      "numerator": 219,
+      "denominator": 219,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-07",
+      "period": "2026-08",
+      "numerator": 313,
+      "denominator": 317,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-08",
+      "period": "2026-08",
+      "numerator": 309,
+      "denominator": 312,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在知情同意书签署的出院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-09",
+      "period": "2026-08",
+      "numerator": 320,
+      "denominator": 320,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-01",
+      "period": "2026-09",
+      "numerator": 313,
+      "denominator": 317,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用抗菌药物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-02",
+      "period": "2026-09",
+      "numerator": 315,
+      "denominator": 315,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤化学治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-03",
+      "period": "2026-09",
+      "numerator": 320,
+      "denominator": 320,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤放射治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-04",
+      "period": "2026-09",
+      "numerator": 219,
+      "denominator": 222,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-05",
+      "period": "2026-09",
+      "numerator": 273,
+      "denominator": 276,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用植入物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-06",
+      "period": "2026-09",
+      "numerator": 369,
+      "denominator": 374,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在临床用血的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-07",
+      "period": "2026-09",
+      "numerator": 254,
+      "denominator": 258,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-08",
+      "period": "2026-09",
+      "numerator": 259,
+      "denominator": 263,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受抢救的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-ME-01",
+      "period": "2026-09",
+      "numerator": 273,
+      "denominator": 274,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：接受CT/MRI检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-ME-02",
+      "period": "2026-09",
+      "numerator": 354,
+      "denominator": 356,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展病理检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-ME-03",
+      "period": "2026-09",
+      "numerator": 320,
+      "denominator": 322,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展细菌培养检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TL-01",
+      "period": "2026-09",
+      "numerator": 260,
+      "denominator": 262,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TL-02",
+      "period": "2026-09",
+      "numerator": 290,
+      "denominator": 293,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TL-03",
+      "period": "2026-09",
+      "numerator": 374,
+      "denominator": 375,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TL-04",
+      "period": "2026-09",
+      "numerator": 303,
+      "denominator": 303,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-01",
+      "period": "2026-09",
+      "numerator": 224,
+      "denominator": 227,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-02",
+      "period": "2026-09",
+      "numerator": 266,
+      "denominator": 271,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-03",
+      "period": "2026-09",
+      "numerator": 265,
+      "denominator": 266,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-04",
+      "period": "2026-09",
+      "numerator": 361,
+      "denominator": 366,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-05",
+      "period": "2026-09",
+      "numerator": 265,
+      "denominator": 268,
+      "caliber_version": "2011.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-06",
+      "period": "2026-09",
+      "numerator": 229,
+      "denominator": 230,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-07",
+      "period": "2026-09",
+      "numerator": 225,
+      "denominator": 225,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-08",
+      "period": "2026-09",
+      "numerator": 320,
+      "denominator": 323,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在知情同意书签署的出院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-09",
+      "period": "2026-09",
+      "numerator": 308,
+      "denominator": 309,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-01",
+      "period": "2026-10",
+      "numerator": 284,
+      "denominator": 289,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用抗菌药物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-02",
+      "period": "2026-10",
+      "numerator": 338,
+      "denominator": 343,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤化学治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-03",
+      "period": "2026-10",
+      "numerator": 240,
+      "denominator": 245,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤放射治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-04",
+      "period": "2026-10",
+      "numerator": 248,
+      "denominator": 250,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-05",
+      "period": "2026-10",
+      "numerator": 247,
+      "denominator": 248,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用植入物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-06",
+      "period": "2026-10",
+      "numerator": 346,
+      "denominator": 346,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在临床用血的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-07",
+      "period": "2026-10",
+      "numerator": 283,
+      "denominator": 286,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-D\u0026T-08",
+      "period": "2026-10",
+      "numerator": 291,
+      "denominator": 291,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受抢救的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-ME-01",
+      "period": "2026-10",
+      "numerator": 302,
+      "denominator": 302,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：接受CT/MRI检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-ME-02",
+      "period": "2026-10",
+      "numerator": 200,
+      "denominator": 204,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展病理检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-ME-03",
+      "period": "2026-10",
+      "numerator": 291,
+      "denominator": 294,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展细菌培养检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TL-01",
+      "period": "2026-10",
+      "numerator": 232,
+      "denominator": 234,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TL-02",
+      "period": "2026-10",
+      "numerator": 319,
+      "denominator": 321,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TL-03",
+      "period": "2026-10",
+      "numerator": 223,
+      "denominator": 223,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TL-04",
+      "period": "2026-10",
+      "numerator": 271,
+      "denominator": 275,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-01",
+      "period": "2026-10",
+      "numerator": 252,
+      "denominator": 255,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-02",
+      "period": "2026-10",
+      "numerator": 243,
+      "denominator": 243,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-03",
+      "period": "2026-10",
+      "numerator": 338,
+      "denominator": 341,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-04",
+      "period": "2026-10",
+      "numerator": 213,
+      "denominator": 214,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-05",
+      "period": "2026-10",
+      "numerator": 294,
+      "denominator": 296,
+      "caliber_version": "2011.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-06",
+      "period": "2026-10",
+      "numerator": 200,
+      "denominator": 202,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-07",
+      "period": "2026-10",
+      "numerator": 298,
+      "denominator": 300,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-08",
+      "period": "2026-10",
+      "numerator": 289,
+      "denominator": 295,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在知情同意书签署的出院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0302",
+      "indicator_code": "MER-TQ-09",
+      "period": "2026-10",
+      "numerator": 337,
+      "denominator": 337,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-01",
+      "period": "2026-08",
+      "numerator": 213,
+      "denominator": 217,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用抗菌药物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-02",
+      "period": "2026-08",
+      "numerator": 294,
+      "denominator": 299,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤化学治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-03",
+      "period": "2026-08",
+      "numerator": 374,
+      "denominator": 379,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤放射治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-04",
+      "period": "2026-08",
+      "numerator": 296,
+      "denominator": 297,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-05",
+      "period": "2026-08",
+      "numerator": 289,
+      "denominator": 292,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用植入物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-06",
+      "period": "2026-08",
+      "numerator": 337,
+      "denominator": 340,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在临床用血的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-07",
+      "period": "2026-08",
+      "numerator": 345,
+      "denominator": 345,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-08",
+      "period": "2026-08",
+      "numerator": 256,
+      "denominator": 256,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受抢救的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-ME-01",
+      "period": "2026-08",
+      "numerator": 264,
+      "denominator": 266,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：接受CT/MRI检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-ME-02",
+      "period": "2026-08",
+      "numerator": 267,
+      "denominator": 271,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展病理检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-ME-03",
+      "period": "2026-08",
+      "numerator": 271,
+      "denominator": 276,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展细菌培养检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TL-01",
+      "period": "2026-08",
+      "numerator": 343,
+      "denominator": 347,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TL-02",
+      "period": "2026-08",
+      "numerator": 284,
+      "denominator": 285,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TL-03",
+      "period": "2026-08",
+      "numerator": 290,
+      "denominator": 290,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TL-04",
+      "period": "2026-08",
+      "numerator": 366,
+      "denominator": 372,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-01",
+      "period": "2026-08",
+      "numerator": 321,
+      "denominator": 322,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-02",
+      "period": "2026-08",
+      "numerator": 279,
+      "denominator": 279,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-03",
+      "period": "2026-08",
+      "numerator": 272,
+      "denominator": 274,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-04",
+      "period": "2026-08",
+      "numerator": 266,
+      "denominator": 269,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-05",
+      "period": "2026-08",
+      "numerator": 361,
+      "denominator": 363,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-06",
+      "period": "2026-08",
+      "numerator": 265,
+      "denominator": 265,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-07",
+      "period": "2026-08",
+      "numerator": 229,
+      "denominator": 233,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-08",
+      "period": "2026-08",
+      "numerator": 225,
+      "denominator": 228,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在知情同意书签署的出院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-09",
+      "period": "2026-08",
+      "numerator": 224,
+      "denominator": 224,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-08-01",
+        "to": "2026-08-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-01",
+      "period": "2026-09",
+      "numerator": 204,
+      "denominator": 206,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用抗菌药物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-02",
+      "period": "2026-09",
+      "numerator": 207,
+      "denominator": 211,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤化学治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-03",
+      "period": "2026-09",
+      "numerator": 206,
+      "denominator": 210,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤放射治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-04",
+      "period": "2026-09",
+      "numerator": 200,
+      "denominator": 205,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-05",
+      "period": "2026-09",
+      "numerator": 303,
+      "denominator": 303,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用植入物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-06",
+      "period": "2026-09",
+      "numerator": 247,
+      "denominator": 252,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在临床用血的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-07",
+      "period": "2026-09",
+      "numerator": 331,
+      "denominator": 334,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-08",
+      "period": "2026-09",
+      "numerator": 343,
+      "denominator": 344,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受抢救的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-ME-01",
+      "period": "2026-09",
+      "numerator": 357,
+      "denominator": 358,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：接受CT/MRI检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-ME-02",
+      "period": "2026-09",
+      "numerator": 258,
+      "denominator": 260,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展病理检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-ME-03",
+      "period": "2026-09",
+      "numerator": 260,
+      "denominator": 265,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展细菌培养检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TL-01",
+      "period": "2026-09",
+      "numerator": 357,
+      "denominator": 358,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TL-02",
+      "period": "2026-09",
+      "numerator": 374,
+      "denominator": 377,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TL-03",
+      "period": "2026-09",
+      "numerator": 278,
+      "denominator": 279,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TL-04",
+      "period": "2026-09",
+      "numerator": 284,
+      "denominator": 284,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-01",
+      "period": "2026-09",
+      "numerator": 306,
+      "denominator": 311,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-02",
+      "period": "2026-09",
+      "numerator": 362,
+      "denominator": 367,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-03",
+      "period": "2026-09",
+      "numerator": 285,
+      "denominator": 285,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-04",
+      "period": "2026-09",
+      "numerator": 277,
+      "denominator": 280,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-05",
+      "period": "2026-09",
+      "numerator": 349,
+      "denominator": 352,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-06",
+      "period": "2026-09",
+      "numerator": 355,
+      "denominator": 357,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-07",
+      "period": "2026-09",
+      "numerator": 243,
+      "denominator": 244,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-08",
+      "period": "2026-09",
+      "numerator": 235,
+      "denominator": 239,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在知情同意书签署的出院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-09",
+      "period": "2026-09",
+      "numerator": 212,
+      "denominator": 213,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-09-01",
+        "to": "2026-09-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-01",
+      "period": "2026-10",
+      "numerator": 231,
+      "denominator": 234,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用抗菌药物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-02",
+      "period": "2026-10",
+      "numerator": 236,
+      "denominator": 239,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤化学治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-03",
+      "period": "2026-10",
+      "numerator": 357,
+      "denominator": 362,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受恶性肿瘤放射治疗的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 8
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-04",
+      "period": "2026-10",
+      "numerator": 357,
+      "denominator": 357,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-05",
+      "period": "2026-10",
+      "numerator": 272,
+      "denominator": 275,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期使用植入物的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-06",
+      "period": "2026-10",
+      "numerator": 279,
+      "denominator": 280,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在临床用血的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-07",
+      "period": "2026-10",
+      "numerator": 360,
+      "denominator": 362,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-D\u0026T-08",
+      "period": "2026-10",
+      "numerator": 314,
+      "denominator": 316,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期接受抢救的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 6
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-ME-01",
+      "period": "2026-10",
+      "numerator": 206,
+      "denominator": 206,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：接受CT/MRI检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-ME-02",
+      "period": "2026-10",
+      "numerator": 284,
+      "denominator": 288,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展病理检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-ME-03",
+      "period": "2026-10",
+      "numerator": 291,
+      "denominator": 293,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期开展细菌培养检查的住院患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TL-01",
+      "period": "2026-10",
+      "numerator": 328,
+      "denominator": 330,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TL-02",
+      "period": "2026-10",
+      "numerator": 300,
+      "denominator": 302,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期住院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TL-03",
+      "period": "2026-10",
+      "numerator": 303,
+      "denominator": 307,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TL-04",
+      "period": "2026-10",
+      "numerator": 307,
+      "denominator": 312,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-01",
+      "period": "2026-10",
+      "numerator": 338,
+      "denominator": 339,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-02",
+      "period": "2026-10",
+      "numerator": 339,
+      "denominator": 339,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 3
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-03",
+      "period": "2026-10",
+      "numerator": 254,
+      "denominator": 257,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-04",
+      "period": "2026-10",
+      "numerator": 249,
+      "denominator": 252,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 5
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-05",
+      "period": "2026-10",
+      "numerator": 198,
+      "denominator": 200,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 2
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-06",
+      "period": "2026-10",
+      "numerator": 200,
+      "denominator": 205,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院手术患者病历总数",
+      "case_codes": {
+        "S72.001": 1
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-07",
+      "period": "2026-10",
+      "numerator": 214,
+      "denominator": 216,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 0
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-08",
+      "period": "2026-10",
+      "numerator": 206,
+      "denominator": 211,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期存在知情同意书签署的出院患者病历总数",
+      "case_codes": {
+        "S72.001": 7
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    },
+    {
+      "dept_code": "0303",
+      "indicator_code": "MER-TQ-09",
+      "period": "2026-10",
+      "numerator": 241,
+      "denominator": 241,
+      "caliber_version": "2021.1",
+      "caliber_note": "分母口径：同期出院患者病历总数",
+      "case_codes": {
+        "S72.001": 4
+      },
+      "stats_window": {
+        "from": "2026-10-01",
+        "to": "2026-10-28"
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "case_id": "g-cont-001",
+  "family": "continuous_deviation",
+  "label": "positive",
+  "intent": "MER-D&T-05 连续 3 期差值都超阈值，判为持续偏离",
+  "key": {
+    "dept_code": "0301",
+    "indicator_code": "MER-D&T-05",
+    "period": "2026-10"
+  },
+  "expect": {
+    "cell_verdict": "ok",
+    "entry_anomaly": "continuous_deviation",
+    "delta": -10.0,
+    "cite_indicator": "MER-D&T-05"
+  },
+  "filing_rows": [
+    {
+      "indicator_code": "MER-D&T-05",
+      "dept_code": "0301",
+      "period": "2026-08",
+      "caliber_version": "2021.1",
+      "numerator": "360",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期使用植入物的住院患者病历总数"
+    },
+    {
+      "indicator_code": "MER-D&T-05",
+      "dept_code": "0301",
+      "period": "2026-09",
+      "caliber_version": "2021.1",
+      "numerator": "360",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期使用植入物的住院患者病历总数"
+    },
+    {
+      "indicator_code": "MER-D&T-05",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "360",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期使用植入物的住院患者病历总数"
+    }
+  ],
+  "system_rows": [
+    {
+      "indicator_code": "MER-D&T-05",
+      "dept_code": "0301",
+      "period": "2026-08",
+      "caliber_version": "2021.1",
+      "numerator": "400",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期使用植入物的住院患者病历总数"
+    },
+    {
+      "indicator_code": "MER-D&T-05",
+      "dept_code": "0301",
+      "period": "2026-09",
+      "caliber_version": "2021.1",
+      "numerator": "400",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期使用植入物的住院患者病历总数"
+    },
+    {
+      "indicator_code": "MER-D&T-05",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "400",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期使用植入物的住院患者病历总数"
+    }
+  ],
+  "source": {
+    "file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+    "doc_no": "国卫办医函〔2021〕28号附件",
+    "locator": "第 6 页 指标十五 · 连续期数阈值见阈值表 data/rule_table.yaml",
+    "excerpt": "指标十五、植入物相关记录符合率（MER-D&T-05）",
+    "note": "判定依据为官方原文；探针载荷（数值 / 填报侧口径声明 / 版本号）为构造值"
+  }
+}

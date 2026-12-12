@@ -1,0 +1,25 @@
+$ ./qcdiff doctor --inbox fixtures/inbox
+qcdiff doctor · 配置自检
+
+检查项              状态     说明
+口径字典             通过     data/caliber_dictionary.yaml（27 项指标，当前口径版本 2021.1）
+阈值表              通过     data/rule_table.yaml（绝对差 ≥ 1 个百分点 或 相对差 ≥ 2，连续 3 期算持续偏离）
+语料底稿             通过     data/source/mrq_control_2021_extract.txt（国卫办医函〔2021〕28号附件 文字层）
+报送投递目录           通过     fixtures/inbox
+HIS 接口基地址        提示     HIS_BASE_URL 未设置
+                          修复: export HIS_BASE_URL=https://his.example.internal（没配 HIS_BASE_URL 时可用 --system 指定系统侧导出文件；配了就走真实出站读）
+HIS 访问令牌         提示     HIS_API_TOKEN 未设置
+                          修复: export HIS_API_TOKEN=…（令牌从信息科申请）（没有令牌时请求不带 Authorization 头，接口多半返回 401）
+质控差异台账基地址        提示     QC_BASE_URL 未设置
+                          修复: export QC_BASE_URL=https://qc.example.internal（本轮未接台账回写，条目只落本地产物）
+台账令牌             提示     QC_API_TOKEN 未设置
+                          修复: export QC_API_TOKEN=…（本轮未接台账回写）
+通知接口基地址          提示     NOTIFY_BASE_URL 未设置
+                          修复: export NOTIFY_BASE_URL=https://im.example.internal（本轮未接定向通知，人工确认后的通知留给后续流程）
+通知令牌             提示     NOTIFY_API_TOKEN 未设置
+                          修复: export NOTIFY_API_TOKEN=…（本轮未接定向通知）
+归因模型端点           提示     MODEL_BASE_URL 未设置
+                          修复: export MODEL_BASE_URL=https://llm-gw.internal/v1（本轮只做口径判定，不做归因；模型不可达时不影响条目产出）
+产物目录             通过     out
+
+自检通过：必填项齐备，可跑 `qcdiff run`。

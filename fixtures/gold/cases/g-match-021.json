@@ -1,0 +1,45 @@
+{
+  "case_id": "g-match-021",
+  "family": "caliber_match_delta",
+  "label": "positive",
+  "intent": "MER-TQ-06（主要手术编码正确率）两侧口径版本与分母口径一致，数值合法，允许求差",
+  "key": {
+    "dept_code": "0301",
+    "indicator_code": "MER-TQ-06",
+    "period": "2026-10"
+  },
+  "expect": {
+    "cell_verdict": "ok",
+    "delta": -0.25,
+    "cite_indicator": "MER-TQ-06"
+  },
+  "filing_rows": [
+    {
+      "indicator_code": "MER-TQ-06",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "399",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期出院手术患者病历总数"
+    }
+  ],
+  "system_rows": [
+    {
+      "indicator_code": "MER-TQ-06",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "400",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期出院手术患者病历总数"
+    }
+  ],
+  "source": {
+    "file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+    "doc_no": "国卫办医函〔2021〕28号附件",
+    "locator": "第 9 页 指标二十四 · 官方分母口径与填报侧声明一致",
+    "excerpt": "指标二十四、主要手术编码正确率（MER-TQ-06）",
+    "note": "判定依据为官方原文；探针载荷（数值 / 填报侧口径声明 / 版本号）为构造值"
+  }
+}

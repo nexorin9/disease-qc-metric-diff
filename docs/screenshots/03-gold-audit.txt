@@ -1,0 +1,22 @@
+$ ./qcdiff gold --dir fixtures/gold
+qcdiff gold · 金标准对拍
+  夹具目录  fixtures/gold
+  用例      101 例（负样本 71 例）
+    caliber_match_delta          24 例
+    caliber_scope_undeclared     3 例
+    caliber_scope_violation      24 例
+    caliber_version_malformed    3 例
+    caliber_version_mismatch     4 例
+    caliber_version_unregistered 6 例
+    cardinality_conflict         3 例
+    continuous_deviation         3 例
+    denominator_zero             3 例
+    dirty_row_reported           3 例
+    formula_input_incomplete     3 例
+    indicator_unknown            6 例
+    missing_report               3 例
+    numerator_exceeds_denominator 3 例
+    required_field_missing       5 例
+    single_deviation             3 例
+    source_missing               2 例
+  结果      通过 101 · 未通过 0

@@ -1,0 +1,52 @@
+{
+  "case_id": "g-card-001",
+  "family": "cardinality_conflict",
+  "label": "negative",
+  "intent": "MER-ME-01 同一「科室 × 指标 × 期间」出现两行，无法一一配对，拒绝出差值",
+  "key": {
+    "dept_code": "0301",
+    "indicator_code": "MER-ME-01",
+    "period": "2026-10"
+  },
+  "expect": {
+    "cell_verdict": "cardinality_conflict"
+  },
+  "filing_rows": [
+    {
+      "indicator_code": "MER-ME-01",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "399",
+      "denominator": "400",
+      "caliber_note": "分母口径：接受CT/MRI检查的住院患者病历总数"
+    },
+    {
+      "indicator_code": "MER-ME-01",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "380",
+      "denominator": "400",
+      "caliber_note": "分母口径：接受CT/MRI检查的住院患者病历总数"
+    }
+  ],
+  "system_rows": [
+    {
+      "indicator_code": "MER-ME-01",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "400",
+      "denominator": "400",
+      "caliber_note": "分母口径：接受CT/MRI检查的住院患者病历总数"
+    }
+  ],
+  "source": {
+    "file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+    "doc_no": "国卫办医函〔2021〕28号附件",
+    "locator": "第 3 页 指标八 · 配对键唯一性约定见 README「关键不变量」",
+    "excerpt": "指标八、CT/MRI检查记录符合率（MER-ME-01）",
+    "note": "判定依据为官方原文；探针载荷（数值 / 填报侧口径声明 / 版本号）为构造值"
+  }
+}

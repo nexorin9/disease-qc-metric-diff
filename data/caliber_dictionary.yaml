@@ -1,0 +1,453 @@
+# 单病种 / 病案质控指标口径字典（权威资产）
+#
+# 来源: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+#       （国卫办医函〔2021〕28号附件《病案管理质量控制指标（2021年版）》，国家卫生健康委办公厅）
+# 底稿: data/source/mrq_control_2021_extract.txt（该 PDF 文字层抽取，sha256 与语料 meta 一致）
+# 纪律: definition / numerator_scope / denominator_scope 必须能在上述底稿里逐句查到，
+#       由 internal/caliber/provenance_test.go 自动核验；公式为 PDF 分式版式的可读重排，
+#       原始分式行在底稿中可查。
+#
+# value_kind:
+#   ratio    —— 官方公式为「分子 ÷ 分母 × 100%」，分子是分母的子集（分子 ≤ 分母）
+#   workload —— 官方公式含两个以上因子（实际工作总月数 ÷ 人员数 ÷ 病历总数），
+#               两列报送表承载不了第三个因子，程序按「口径输入不完整」拒绝出差值
+
+meta:
+  title: 病案管理质量控制指标（2021年版）
+  doc_no: 国卫办医函〔2021〕28号附件
+  issuer: 国家卫生健康委办公厅
+  issued_at: "2021-01-15"
+  source_file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+  source_sha256_12: 757d26e50ee5
+  source_excerpt_file: data/source/mrq_control_2021_extract.txt
+  caliber_version: "2021.1"
+  indicator_count: 27
+
+versions:
+  - version: "2021.1"
+    status: current
+    doc_no: 国卫办医函〔2021〕28号附件
+    source_file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+    applies_to: ["*"]
+    note: 本系统当前登记的指标口径版本（27 项指标现行口径）
+  - version: "2011.1"
+    status: legacy
+    doc_no: 卫医政发〔2011〕84号 / 国卫办医发〔2016〕24号
+    source_file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+    applies_to:
+      - MER-TQ-03
+      - MER-TQ-04
+      - MER-TQ-05
+      - MER-TQ-06
+    note: >-
+      病案首页填写与编码口径的沿用版本。国卫办医函〔2021〕28号附件在上述四项指标的「说明」中
+      引述《卫生部关于修订住院病案首页的通知》（卫医政发〔2011〕84号）与《国家卫生计生委办公厅
+      关于印发住院病案首页数据填写质量规范（暂行）》（国卫办医发〔2016〕24号），
+      见 data/source/mrq_control_2021_extract.txt 第 8—9 页。系统侧仍按 2011.1 报数时，
+      与填报侧 2021.1 口径不一致，拒绝出差值。
+
+indicators:
+  - code: MER-HR-01
+    ordinal: 指标一
+    name: 住院病案管理人员月均负担出院患者病历数
+    category: 一、人力资源配置指标
+    value_kind: workload
+    numerator_scope: 实际工作总月数
+    denominator_scope: 同期住院病案管理人员 / 出院患者病历总数
+    formula: 住院病案管理人员月均负担出院患者病历数 = 实际工作总月数 ÷ 同期住院病案管理人员 ÷ 出院患者病历总数
+    definition: 单位时间内，每名住院病案管理人员每月平均负担的出院患者病历数。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 1
+      excerpt: 指标一、住院病案管理人员月均负担出院患者病历数（MER-HR-01）
+
+  - code: MER-HR-02
+    ordinal: 指标二
+    name: 门诊病案管理人员月均负担门诊患者病历数
+    category: 一、人力资源配置指标
+    value_kind: workload
+    numerator_scope: 实际工作总月数
+    denominator_scope: 同期门诊病案管理人员 / 门诊患者病历总数
+    formula: 门诊病案管理人员月均负担门诊患者病历数 = 实际工作总月数 ÷ 同期门诊病案管理人员 ÷ 门诊患者病历总数
+    definition: 单位时间内，每名门诊病案管理人员每月平均负担的门诊患者病历数。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 1
+      excerpt: 指标二、门诊病案管理人员月均负担门诊患者病历数（MER-HR-02）
+
+  - code: MER-HR-03
+    ordinal: 指标三
+    name: 病案编码人员月均负担出院患者病历数
+    category: 一、人力资源配置指标
+    value_kind: workload
+    numerator_scope: 工作总月数
+    denominator_scope: 同期病案编码人员 / 出院患者病历总数
+    formula: 病案编码人员月均负担出院患者病历数 = 工作总月数 ÷ 同期病案编码人员 ÷ 出院患者病历总数
+    definition: 单位时间内，每名病案编码人员每月平均负担的出院患者病历数。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 2
+      excerpt: 指标三、病案编码人员月均负担出院患者病历数（MER-HR-03）
+
+  - code: MER-TL-01
+    ordinal: 指标四
+    name: 入院记录24小时内完成率
+    category: 二、病历书写时效性指标
+    value_kind: ratio
+    numerator_scope: 入院记录在患者入院24小时内完成的住院患者病历数
+    denominator_scope: 同期住院患者病历总数
+    formula: 入院记录24小时内完成率 = 入院记录在患者入院24小时内完成的住院患者病历数 ÷ 同期住院患者病历总数 × 100%
+    definition: 单位时间内，入院记录在患者入院24小时内完成的住院患者病历数占同期住院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 2
+      excerpt: 指标四、入院记录24 小时内完成率（MER-TL-01）
+
+  - code: MER-TL-02
+    ordinal: 指标五
+    name: 手术记录24小时内完成率
+    category: 二、病历书写时效性指标
+    value_kind: ratio
+    numerator_scope: 手术记录在术后24小时内完成的住院患者病历数
+    denominator_scope: 同期住院手术患者病历总数
+    formula: 手术记录24小时内完成率 = 手术记录在术后24小时内完成的住院患者病历数 ÷ 同期住院手术患者病历总数 × 100%
+    definition: 单位时间内，手术记录在术后24小时内完成的住院患者病历数占同期住院手术患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 2
+      excerpt: 指标五、手术记录24 小时内完成率（MER-TL-02）
+
+  - code: MER-TL-03
+    ordinal: 指标六
+    name: 出院记录24小时内完成率
+    category: 二、病历书写时效性指标
+    value_kind: ratio
+    numerator_scope: 出院记录在患者出院后24小时内完成的病历数
+    denominator_scope: 同期出院患者病历总数
+    formula: 出院记录24小时内完成率 = 出院记录在患者出院后24小时内完成的病历数 ÷ 同期出院患者病历总数 × 100%
+    definition: 单位时间内，出院记录在患者出院后24小时内完成的病历数占同期出院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 2
+      excerpt: 指标六、出院记录24小时内完成率（MER-TL-03）
+
+  - code: MER-TL-04
+    ordinal: 指标七
+    name: 病案首页24小时内完成率
+    category: 二、病历书写时效性指标
+    value_kind: ratio
+    numerator_scope: 病案首页在患者出院后24小时内完成的病历数
+    denominator_scope: 同期出院患者病历总数
+    formula: 病案首页24小时内完成率 = 病案首页在患者出院后24小时内完成的病历数 ÷ 同期出院患者病历总数 × 100%
+    definition: 单位时间内，病案首页在患者出院后24小时内完成的病历数占同期出院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 3
+      excerpt: 指标七、病案首页24 小时内完成率（MER-TL-04）
+
+  - code: MER-ME-01
+    ordinal: 指标八
+    name: CT/MRI检查记录符合率
+    category: 三、重大检查记录符合率
+    value_kind: ratio
+    numerator_scope: CT/MRI检查医嘱、报告单、病程记录相对应的住院患者病历数
+    denominator_scope: 接受CT/MRI检查的住院患者病历总数
+    formula: CT/MRI检查记录符合率 = CT/MRI检查医嘱、报告单、病程记录相对应的住院患者病历数 ÷ 接受CT/MRI检查的住院患者病历总数 × 100%（原文「定义」句作「占接受CT/MRI检查的…」，「计算公式」分母版式作「同期接受CT/MRI检查的…」，见原文第 3 页）
+    definition: 单位时间内，CT/MRI检查医嘱、报告单、病程记录相对应的住院患者病历数占接受CT/MRI检查的住院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 3
+      excerpt: 指标八、CT/MRI检查记录符合率（MER-ME-01）
+
+  - code: MER-ME-02
+    ordinal: 指标九
+    name: 病理检查记录符合率
+    category: 三、重大检查记录符合率
+    value_kind: ratio
+    numerator_scope: 手术记录、病理检查报告单、病程记录相对应的住院患者病历数
+    denominator_scope: 同期开展病理检查的住院患者病历总数
+    formula: 病理检查记录符合率 = 手术记录、病理检查报告单、病程记录相对应的住院患者病历数 ÷ 同期开展病理检查的住院患者病历总数 × 100%
+    definition: 单位时间内，手术记录、病理检查报告单、病程记录相对应的住院患者病历数占同期开展病理检查的住院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 3
+      excerpt: 指标九、病理检查记录符合率（MER-ME-02）
+
+  - code: MER-ME-03
+    ordinal: 指标十
+    name: 细菌培养检查记录符合率
+    category: 三、重大检查记录符合率
+    value_kind: ratio
+    numerator_scope: 细菌培养检查的医嘱、报告单、病程记录相对应的住院患者病历数
+    denominator_scope: 同期开展细菌培养检查的住院患者病历总数
+    formula: 细菌培养检查记录符合率 = 细菌培养检查的医嘱、报告单、病程记录相对应的住院患者病历数 ÷ 同期开展细菌培养检查的住院患者病历总数 × 100%
+    definition: 单位时间内，细菌培养检查的医嘱、报告单、病程记录相对应的住院患者病历数占同期开展细菌培养检查的住院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 4
+      excerpt: 指标十、细菌培养检查记录符合率（MER-ME-03）
+
+  - code: MER-D&T-01
+    ordinal: 指标十一
+    name: 抗菌药物使用记录符合率
+    category: 四、诊疗行为记录符合率
+    value_kind: ratio
+    numerator_scope: 抗菌药物使用医嘱、病程记录相对应的住院患者病历数
+    denominator_scope: 同期使用抗菌药物的住院患者病历总数
+    formula: 抗菌药物使用记录符合率 = 抗菌药物使用医嘱、病程记录相对应的住院患者病历数 ÷ 同期使用抗菌药物的住院患者病历总数 × 100%
+    definition: 单位时间内，抗菌药物使用医嘱、病程记录相对应的住院患者病历数占同期使用抗菌药物的住院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 4
+      excerpt: 指标十一、抗菌药物使用记录符合率（MER-D&T-01）
+
+  - code: MER-D&T-02
+    ordinal: 指标十二
+    name: 恶性肿瘤化学治疗记录符合率
+    category: 四、诊疗行为记录符合率
+    value_kind: ratio
+    numerator_scope: 恶性肿瘤化学治疗医嘱、病程记录相对应的住院患者病历数
+    denominator_scope: 同期接受恶性肿瘤化学治疗的住院患者病历总数
+    formula: 恶性肿瘤化学治疗记录符合率 = 恶性肿瘤化学治疗医嘱、病程记录相对应的住院患者病历数 ÷ 同期接受恶性肿瘤化学治疗的住院患者病历总数 × 100%
+    definition: 单位时间内，恶性肿瘤化学治疗医嘱、病程记录相对应的住院患者病历数占同期接受恶性肿瘤化学治疗的住院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 5
+      excerpt: 指标十二、恶性肿瘤化学治疗记录符合率（MER-D&T-02）
+
+  - code: MER-D&T-03
+    ordinal: 指标十三
+    name: 恶性肿瘤放射治疗记录符合率
+    category: 四、诊疗行为记录符合率
+    value_kind: ratio
+    numerator_scope: 恶性肿瘤放射治疗医嘱（治疗单）、病程记录相对应的住院患者病历数
+    denominator_scope: 同期接受恶性肿瘤放射治疗的住院患者病历总数
+    formula: 恶性肿瘤放射治疗记录符合率 = 恶性肿瘤放射治疗医嘱（治疗单）、病程记录相对应的住院患者病历数 ÷ 同期接受恶性肿瘤放射治疗的住院患者病历总数 × 100%（原文「定义」句作「同期接受…」，「计算公式」分母版式作「同期开展…」，见原文第 5—6 页；本字典取定义句）
+    definition: 单位时间内，恶性肿瘤放射治疗医嘱（治疗单）、病程记录相对应的住院患者病历数占同期接受恶性肿瘤放射治疗的住院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 5
+      excerpt: 指标十三、恶性肿瘤放射治疗记录符合率（MER-D&T-03）
+
+  - code: MER-D&T-04
+    ordinal: 指标十四
+    name: 手术相关记录完整率
+    category: 四、诊疗行为记录符合率
+    value_kind: ratio
+    numerator_scope: 手术相关记录完整的住院手术患者病历数
+    denominator_scope: 同期住院手术患者病历总数
+    formula: 手术相关记录完整率 = 手术相关记录完整的住院手术患者病历数 ÷ 同期住院手术患者病历总数 × 100%
+    definition: 单位时间内，手术相关记录完整的住院手术患者病历数占同期住院手术患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 6
+      excerpt: 指标十四、手术相关记录完整率（MER-D&T-04）
+
+  - code: MER-D&T-05
+    ordinal: 指标十五
+    name: 植入物相关记录符合率
+    category: 四、诊疗行为记录符合率
+    value_kind: ratio
+    numerator_scope: 植入物相关记录符合的住院患者病历数
+    denominator_scope: 同期使用植入物的住院患者病历总数
+    formula: 植入物相关记录符合率 = 植入物相关记录符合的住院患者病历数 ÷ 同期使用植入物的住院患者病历总数 × 100%
+    definition: 单位时间内，植入物相关记录符合的住院患者病历数占同期使用植入物的住院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 6
+      excerpt: 指标十五、植入物相关记录符合率（MER-D&T-05）
+
+  - code: MER-D&T-06
+    ordinal: 指标十六
+    name: 临床用血相关记录符合率
+    category: 四、诊疗行为记录符合率
+    value_kind: ratio
+    numerator_scope: 临床用血相关记录符合的住院患者病历数
+    denominator_scope: 同期存在临床用血的住院患者病历总数
+    formula: 临床用血相关记录符合率 = 临床用血相关记录符合的住院患者病历数 ÷ 同期存在临床用血的住院患者病历总数 × 100%
+    definition: 单位时间内，临床用血相关记录符合的住院患者病历数占同期存在临床用血的住院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 6
+      excerpt: 指标十六、临床用血相关记录符合率（MER-D&T-06）
+
+  - code: MER-D&T-07
+    ordinal: 指标十七
+    name: 医师查房记录完整率
+    category: 四、诊疗行为记录符合率
+    value_kind: ratio
+    numerator_scope: 医师查房记录完整的住院患者病历数
+    denominator_scope: 同期住院患者病历总数
+    formula: 医师查房记录完整率 = 医师查房记录完整的住院患者病历数 ÷ 同期住院患者病历总数 × 100%
+    definition: 单位时间内，医师查房记录完整的住院患者病历数占同期住院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 7
+      excerpt: 指标十七、医师查房记录完整率（MER-D&T-07）
+
+  - code: MER-D&T-08
+    ordinal: 指标十八
+    name: 患者抢救记录及时完成率
+    category: 四、诊疗行为记录符合率
+    value_kind: ratio
+    numerator_scope: 抢救记录及时完成的住院患者病历数
+    denominator_scope: 同期接受抢救的住院患者病历总数
+    formula: 患者抢救记录及时完成率 = 抢救记录及时完成的住院患者病历数 ÷ 同期接受抢救的住院患者病历总数 × 100%
+    definition: 单位时间内，抢救记录及时完成的住院患者病历数占同期接受抢救的住院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 7
+      excerpt: 指标十八、患者抢救记录及时完成率（MER-D&T-08）
+
+  - code: MER-TQ-01
+    ordinal: 指标十九
+    name: 出院患者病历2日归档率
+    category: 五、病历归档质量指标
+    value_kind: ratio
+    numerator_scope: 2个工作日内完成归档的出院患者病历数
+    denominator_scope: 同期出院患者病历总数
+    formula: 出院患者病历2日归档率 = 2个工作日内完成归档的出院患者病历数 ÷ 同期出院患者病历总数 × 100%
+    definition: 单位时间内，2个工作日内完成归档的出院患者病历数占同期出院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 8
+      excerpt: 指标十九、出院患者病历2 日归档率（MER-TQ-01）
+
+  - code: MER-TQ-02
+    ordinal: 指标二十
+    name: 出院患者病历归档完整率
+    category: 五、病历归档质量指标
+    value_kind: ratio
+    numerator_scope: 归档病历内容完整的出院患者病历数
+    denominator_scope: 同期出院患者病历总数
+    formula: 出院患者病历归档完整率 = 归档病历内容完整的出院患者病历数 ÷ 同期出院患者病历总数 × 100%
+    definition: 单位时间内，归档病历内容完整的出院患者病历数占同期出院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 8
+      excerpt: 指标二十、出院患者病历归档完整率（MER-TQ-02）
+
+  - code: MER-TQ-03
+    ordinal: 指标二十一
+    name: 主要诊断填写正确率
+    category: 五、病历归档质量指标
+    value_kind: ratio
+    numerator_scope: 病案首页中主要诊断填写正确的出院患者病历数
+    denominator_scope: 同期出院患者病历总数
+    formula: 主要诊断填写正确率 = 病案首页中主要诊断填写正确的出院患者病历数 ÷ 同期出院患者病历总数 × 100%
+    definition: 单位时间内，病案首页中主要诊断填写正确的出院患者病历数占同期出院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 8
+      excerpt: 指标二十一、主要诊断填写正确率（MER-TQ-03）
+
+  - code: MER-TQ-04
+    ordinal: 指标二十二
+    name: 主要诊断编码正确率
+    category: 五、病历归档质量指标
+    value_kind: ratio
+    numerator_scope: 病案首页中主要诊断编码正确的出院患者病历数
+    denominator_scope: 同期出院患者病历总数
+    formula: 主要诊断编码正确率 = 病案首页中主要诊断编码正确的出院患者病历数 ÷ 同期出院患者病历总数 × 100%
+    definition: 单位时间内，病案首页中主要诊断编码正确的出院患者病历数占同期出院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 9
+      excerpt: 指标二十二、主要诊断编码正确率（MER-TQ-04）
+
+  - code: MER-TQ-05
+    ordinal: 指标二十三
+    name: 主要手术填写正确率
+    category: 五、病历归档质量指标
+    value_kind: ratio
+    numerator_scope: 病案首页中主要手术填写正确的出院患者病历数
+    denominator_scope: 同期出院手术患者病历总数
+    formula: 主要手术填写正确率 = 病案首页中主要手术填写正确的出院患者病历数 ÷ 同期出院手术患者病历总数 × 100%
+    definition: 单位时间内，病案首页中主要手术填写正确的出院患者病历数占同期出院手术患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 9
+      excerpt: 指标二十三、主要手术填写正确率（MER-TQ-05）
+
+  - code: MER-TQ-06
+    ordinal: 指标二十四
+    name: 主要手术编码正确率
+    category: 五、病历归档质量指标
+    value_kind: ratio
+    numerator_scope: 病案首页中主要手术编码正确的出院患者病历数
+    denominator_scope: 同期出院手术患者病历总数
+    formula: 主要手术编码正确率 = 病案首页中主要手术编码正确的出院患者病历数 ÷ 同期出院手术患者病历总数 × 100%
+    definition: 单位时间内，病案首页中主要手术编码正确的出院患者病历数占同期出院手术患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 9
+      excerpt: 指标二十四、主要手术编码正确率（MER-TQ-06）
+
+  - code: MER-TQ-07
+    ordinal: 指标二十五
+    name: 不合理复制病历发生率
+    category: 五、病历归档质量指标
+    value_kind: ratio
+    numerator_scope: 出现不合理复制病历内容的出院患者病历数
+    denominator_scope: 同期出院患者病历总数
+    formula: 不合理复制病历发生率 = 出现不合理复制病历内容的出院患者病历数 ÷ 同期出院患者病历总数 × 100%
+    definition: 单位时间内，出现不合理复制病历内容的出院患者病历数占同期出院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 10
+      excerpt: 指标二十五、不合理复制病历发生率（MER-TQ-07）
+
+  - code: MER-TQ-08
+    ordinal: 指标二十六
+    name: 知情同意书规范签署率
+    category: 五、病历归档质量指标
+    value_kind: ratio
+    numerator_scope: 规范签署知情同意书的出院患者病历数
+    denominator_scope: 同期存在知情同意书签署的出院患者病历总数
+    formula: 知情同意书规范签署率 = 规范签署知情同意书的出院患者病历数 ÷ 同期存在知情同意书签署的出院患者病历总数 × 100%
+    definition: 单位时间内，规范签署知情同意书的出院患者病历数占同期存在知情同意书签署的出院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 10
+      excerpt: 指标二十六、知情同意书规范签署率（MER-TQ-08）
+
+  - code: MER-TQ-09
+    ordinal: 指标二十七
+    name: 甲级病历率
+    category: 五、病历归档质量指标
+    value_kind: ratio
+    numerator_scope: 甲级出院患者病历数
+    denominator_scope: 同期出院患者病历总数
+    formula: 甲级病历率 = 甲级出院患者病历数 ÷ 同期出院患者病历总数 × 100%
+    definition: 单位时间内，甲级出院患者病历数占同期出院患者病历总数的比例。
+    source:
+      file: domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf
+      doc_no: 国卫办医函〔2021〕28号附件
+      page: 11
+      excerpt: 指标二十七、甲级病历率（MER-TQ-09）

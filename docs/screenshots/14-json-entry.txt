@@ -1,0 +1,32 @@
+$ python -c "import json; d=json.load(open('out/discrepancies.json',encoding='utf-8')); print(json.dumps(d['entries'][0],ensure_ascii=False,indent=2))"
+{
+  "dept_code": "0301",
+  "indicator_code": "MER-TQ-05",
+  "period": "2026-08",
+  "caliber_version": "2021.1",
+  "filing_value": null,
+  "system_value": null,
+  "delta": null,
+  "verdict": "caliber_scope_violation",
+  "anomaly_kind": "caliber_refused",
+  "status": "detected",
+  "reason": "填报侧声明的分母口径「同期出院患者病历总数」与官方口径「同期出院手术患者病历总数」不一致，拒绝出差值",
+  "basis": [
+    {
+      "indicator_code": "MER-TQ-05",
+      "field": "denominator_scope",
+      "doc_no": "国卫办医函〔2021〕28号附件",
+      "file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "page": 9,
+      "excerpt": "同期出院手术患者病历总数"
+    },
+    {
+      "indicator_code": "MER-TL-03",
+      "field": "denominator_scope",
+      "doc_no": "国卫办医函〔2021〕28号附件",
+      "file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+      "page": 2,
+      "excerpt": "出院记录24小时内完成率（MER-TL-03）官方分母口径：同期出院患者病历总数"
+    }
+  ]
+}

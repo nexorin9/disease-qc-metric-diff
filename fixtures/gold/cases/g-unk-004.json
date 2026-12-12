@@ -1,0 +1,43 @@
+{
+  "case_id": "g-unk-004",
+  "family": "indicator_unknown",
+  "label": "negative",
+  "intent": "指标编号 MER-ME-04 不在《病案管理质量控制指标（2021年版）》的 27 项内，拒绝出差值",
+  "key": {
+    "dept_code": "0301",
+    "indicator_code": "MER-ME-04",
+    "period": "2026-10"
+  },
+  "expect": {
+    "cell_verdict": "indicator_unknown"
+  },
+  "filing_rows": [
+    {
+      "indicator_code": "MER-ME-04",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "399",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期出院患者病历总数"
+    }
+  ],
+  "system_rows": [
+    {
+      "indicator_code": "MER-ME-04",
+      "dept_code": "0301",
+      "period": "2026-10",
+      "caliber_version": "2021.1",
+      "numerator": "400",
+      "denominator": "400",
+      "caliber_note": "分母口径：同期出院患者病历总数"
+    }
+  ],
+  "source": {
+    "file": "domain/corpus/records/mrq_control_2021_病案管理质量控制指标2021年版.pdf",
+    "doc_no": "国卫办医函〔2021〕28号附件",
+    "locator": "全文共 27 项指标，末项见第 11 页 指标二十七",
+    "excerpt": "指标二十七、甲级病历率（MER-TQ-09）",
+    "note": "官方文件只定义这 27 项；编号不在表内即拒绝"
+  }
+}
